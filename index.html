@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Proteins</title>
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+<header class="site-header" id="site-header">
+  <div class="container site-header__inner">
+    <a class="site-header__brand" href="#hero" data-i18n-aria-label="brand_aria" aria-label="Proteins — ir para o início">Proteins</a>
+
+    <button class="site-header__toggle" type="button"
+            data-i18n-aria-label="menu_aria" aria-label="Abrir menu" aria-expanded="false" aria-controls="site-nav">
+      <span></span><span></span><span></span>
+    </button>
+
+    <nav class="site-nav" id="site-nav" aria-label="Navegação principal">
+      <a class="site-nav__link" href="#hero" data-i18n="nav_home">Início</a>
+      <a class="site-nav__link" href="#missao" data-i18n="nav_mission">Missão</a>
+
+      <div class="site-nav__group">
+        <button class="site-nav__link site-nav__trigger" type="button"
+                aria-expanded="false" aria-controls="menu-produtos">
+          <span data-i18n="nav_products">Produtos</span>
+          <svg viewBox="0 0 10 6" aria-hidden="true" focusable="false"><path d="M0 0l5 6 5-6z"/></svg>
+        </button>
+        <div class="site-nav__menu" id="menu-produtos">
+          <a href="#produto-farinha" data-i18n="prod_farinha">Farinha de larva</a>
+          <a href="#produto-oleo" data-i18n="prod_oleo">Óleo de inseto</a>
+          <a href="#produto-larvas-vivas" data-i18n="prod_vivas">Larvas vivas</a>
+          <a href="#produto-larvas-secas" data-i18n="prod_secas">Larvas secas</a>
+          <a href="#produto-frass" data-i18n="prod_frass">Frass</a>
+        </div>
+      </div>
+
+      <a class="site-nav__link" href="#contato" data-i18n="nav_contact">Contato</a>
+
+      <div class="lang-switch" role="group" data-i18n-aria-label="lang_label" aria-label="Idioma">
+        <button class="lang-switch__btn" type="button" data-lang="pt" aria-pressed="false">PT</button>
+        <button class="lang-switch__btn" type="button" data-lang="es" aria-pressed="false">ES</button>
+        <button class="lang-switch__btn" type="button" data-lang="en" aria-pressed="false">EN</button>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<section class="hero" id="hero">
+  <div class="hero__sticky">
+    <div class="hero__media">
+
+      <video class="hero__video" autoplay muted loop playsinline preload="auto"
+             poster="fotosExemplo/hero-poster.jpg">
+        <source src="Fotos/video01.mp4" type="video/mp4" />
+      </video>
+
+      <div class="hero__overlay"></div>
+
+      <div class="hero__inner">
+
+        <p class="hero__lead" data-i18n="hero_lead">Seja bem-vindo.</p>
+        <p class="hero__text" data-i18n="hero_p1">Acreditamos que alimentar o mundo não precisa custar o planeta — e foi por isso que olhamos para onde quase ninguém olhava: uma pequena larva, capaz de transformar o que seria desperdício em proteína de verdade.</p>
+        <p class="hero__text" data-i18n="hero_p2">Dela nasce uma nutrição de alta digestibilidade para aves, suínos, peixes e pets, com uma fração da pegada ambiental dos métodos tradicionais. Cada ciclo que fechamos é menos terra explorada, menos água consumida, menos desperdício deixado para trás.</p>
+        <p class="hero__text" data-i18n="hero_p3">Porque cada escolha importa. E, ao lado dos nossos clientes, escolhemos um futuro em que crescer e cuidar caminham lado a lado — pelas pessoas, pelos animais e pela terra que herdamos.</p>
+        <p class="hero__text hero__text--closing" data-i18n="hero_p4">Essa é a nossa razão de existir. Esse é o futuro que construímos, juntos.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="mission" id="missao">
+  <div class="container mission__grid">
+
+    <div class="mission__text">
+
+      <p class="kicker kicker--light" data-i18n="mission_kicker">Economia circular</p>
+      <h3 class="mission__statement" data-i18n="mission_statement">Na Proteins, enxergamos valor onde o mundo enxerga descarte.</h3>
+
+      <p class="mission__p" data-i18n="mission_p1">Usando a tecnologia da Mosca-Soldado-Negra (BSF), praticamos a economia circular em sua forma mais pura: coletamos resíduos orgânicos que seriam jogados fora e os entregamos às nossas larvas. Em poucos dias, elas devoram o que era "lixo" e o transformam em biomassa nobre, de altíssima qualidade.</p>
+
+      <p class="mission__p" data-i18n="mission_intro">Desse ciclo nascem cinco soluções que alimentam a vida:</p>
+      <ul class="mission__list">
+        <li data-i18n="mission_li1"><strong>Farinha de Larva</strong> — rica em proteína e aminoácidos, substitui a soja e a farinha de peixe nas rações.</li>
+        <li data-i18n="mission_li2"><strong>Óleo de Inseto</strong> — fonte de energia saudável e rico em ácido láurico, nutre os animais com mais eficiência.</li>
+        <li data-i18n="mission_li3"><strong>Larvas Vivas</strong> — alimentam peixes, aves, répteis e servem à criação.</li>
+        <li data-i18n="mission_li4"><strong>Larvas Secas</strong> — práticas e duráveis, abastecem o mercado de pet food.</li>
+        <li data-i18n="mission_li5"><strong>Frass</strong> — nosso fertilizante orgânico, devolve à terra a força para fazer crescer.</li>
+      </ul>
+
+      <p class="mission__p" data-i18n="mission_p2">É um equilíbrio perfeito: de um lado, limpamos o meio ambiente consumindo o que seria desperdício. Do outro, entregamos nutrição de alta performance para animais e plantações.</p>
+
+      <p class="mission__p mission__p--closing" data-i18n="mission_p3">Tudo volta ao seu lugar. Nada se perde. Esse é o ciclo que a Proteins escolheu fechar — pela terra, pelos animais e por um futuro onde nada é desperdiçado.</p>
+    </div>
+
+    <img class="mission__photo" src="Fotos/larva.png"
+         data-i18n-alt="mission_photo_alt"
+         alt="Larvas da Mosca-Soldado-Negra usadas no processo da Proteins" />
+  </div>
+</section>
+
+<aside class="aviso-consulta">
+  <div class="container aviso-consulta__inner">
+    <p data-i18n="aviso">Todos os produtos são comercializados <strong>sob consulta</strong>. Fale com nosso time para negociar volumes, condições e preços.</p>
+  </div>
+</aside>
+
+<section class="product" id="produto-farinha">
+  <div class="container">
+    <p class="kicker" data-i18n="p1_kicker">Proteína</p>
+    <h2 class="product__name" data-i18n="p1_name">Farinha de larva</h2>
+    <div class="product__grid">
+      <div class="product__about">
+        <h3 class="product__subtitle" data-i18n="sub_about">Sobre o produto</h3>
+        <p data-i18n="p1_about">A farinha de BSF é uma fonte sustentável de proteína de alta qualidade, produzida a partir de larvas criadas em um sistema de economia circular. Rica em aminoácidos essenciais, lipídios, minerais e compostos bioativos, é uma excelente alternativa para formulações destinadas à aquicultura, avicultura, suinocultura, pet food e outras aplicações em nutrição animal.</p>
+      </div>
+      <div class="product__benefits">
+        <h3 class="product__subtitle" data-i18n="sub_benefits">Benefícios</h3>
+        <ul class="product__list">
+          <li data-i18n="p1_b1">Alto teor proteico.</li>
+          <li data-i18n="p1_b2">Excelente digestibilidade.</li>
+          <li data-i18n="p1_b3">Fonte natural de nutrientes essenciais.</li>
+          <li data-i18n="p1_b4">Produção sustentável com baixa pegada ambiental.</li>
+          <li data-i18n="p1_b5">Contribuição para a redução da dependência de ingredientes convencionais.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div data-contato-produto="p1_name"></div>
+  </div>
+</section>
+
+<section class="product" id="produto-oleo">
+  <div class="container">
+    <p class="kicker" data-i18n="p2_kicker">Energia &amp; lipídios</p>
+    <h2 class="product__name" data-i18n="p2_name">Óleo de inseto</h2>
+    <div class="product__grid">
+      <div class="product__about">
+        <h3 class="product__subtitle" data-i18n="sub_about">Sobre o produto</h3>
+        <p data-i18n="p2_about">O óleo de BSF é um ingrediente funcional obtido a partir das larvas da Mosca-Soldado-Negra, caracterizado pela presença de ácidos graxos de interesse nutricional, especialmente o ácido láurico. Pode ser utilizado em formulações para nutrição animal, contribuindo como fonte energética e ingrediente funcional.</p>
+      </div>
+      <div class="product__benefits">
+        <h3 class="product__subtitle" data-i18n="sub_main_benefits">Principais benefícios</h3>
+        <ul class="product__list">
+          <li data-i18n="p2_b1">Fonte concentrada de energia.</li>
+          <li data-i18n="p2_b2">Rico em ácido láurico.</li>
+          <li data-i18n="p2_b3">Excelente estabilidade oxidativa.</li>
+          <li data-i18n="p2_b4">Alternativa sustentável a óleos convencionais.</li>
+          <li data-i18n="p2_b5">Aplicação em rações para diferentes espécies animais.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div data-contato-produto="p2_name"></div>
+  </div>
+</section>
+
+<section class="product" id="produto-larvas-vivas">
+  <div class="container">
+    <p class="kicker" data-i18n="p3_kicker">In natura</p>
+    <h2 class="product__name" data-i18n="p3_name">Larvas vivas de Mosca-Soldado-Negra (BSF)</h2>
+    <div class="product__grid">
+      <div class="product__about">
+        <h3 class="product__subtitle" data-i18n="sub_about">Sobre o produto</h3>
+        <p data-i18n="p3_about1">As larvas vivas de Mosca-Soldado-Negra produzidas pela PROTEINS são criadas sob rigorosos padrões de qualidade e manejo, garantindo elevado desempenho nutricional e excelente vigor biológico. São destinadas principalmente à alimentação animal, reprodução, pesquisa, compostagem biológica e projetos de produção de insetos.</p>
+        <p data-i18n="p3_about2">As larvas vivas representam uma alternativa natural e sustentável para suplementação alimentar de aves, peixes, répteis e outras espécies, fornecendo proteínas, lipídios e micronutrientes essenciais.</p>
+
+        <h3 class="product__subtitle" data-i18n="sub_main_apps">Principais aplicações</h3>
+        <ul class="product__list">
+          <li data-i18n="p3_a1">Alimentação de aves ornamentais e de produção.</li>
+          <li data-i18n="p3_a2">Aquicultura e piscicultura.</li>
+          <li data-i18n="p3_a3">Alimentação de répteis e animais exóticos.</li>
+          <li data-i18n="p3_a4">Produção de matrizes e reprodução de BSF.</li>
+          <li data-i18n="p3_a5">Compostagem e bioconversão de resíduos orgânicos.</li>
+          <li data-i18n="p3_a6">Pesquisa e desenvolvimento.</li>
+        </ul>
+      </div>
+      <div class="product__benefits">
+        <h3 class="product__subtitle" data-i18n="sub_main_benefits">Principais benefícios</h3>
+        <ul class="product__list">
+          <li data-i18n="p3_b1">Elevado valor nutricional.</li>
+          <li data-i18n="p3_b2">Alta palatabilidade.</li>
+          <li data-i18n="p3_b3">Produto natural e sustentável.</li>
+          <li data-i18n="p3_b4">Excelente desempenho zootécnico.</li>
+          <li data-i18n="p3_b5">Produção alinhada aos princípios da economia circular.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div data-contato-produto="p3_name"></div>
+  </div>
+</section>
+
+<section class="product" id="produto-larvas-secas">
+  <div class="container">
+    <p class="kicker" data-i18n="p4_kicker">Desidratado</p>
+    <h2 class="product__name" data-i18n="p4_name">Larvas secas de Mosca-Soldado-Negra (BSF)</h2>
+    <div class="product__grid">
+      <div class="product__about">
+        <h3 class="product__subtitle" data-i18n="sub_about">Sobre o produto</h3>
+        <p data-i18n="p4_about1">As larvas secas de BSF são obtidas por meio de um processo controlado de desidratação, preservando suas características nutricionais e proporcionando maior estabilidade, facilidade de armazenamento e praticidade de uso.</p>
+        <p data-i18n="p4_about2">Ricas em proteínas, lipídios e minerais, são uma excelente opção para utilização direta na alimentação animal ou como ingrediente para formulações nutricionais.</p>
+
+        <h3 class="product__subtitle" data-i18n="sub_main_apps">Principais aplicações</h3>
+        <ul class="product__list">
+          <li data-i18n="p4_a1">Alimentação de aves.</li>
+          <li data-i18n="p4_a2">Aquicultura e piscicultura.</li>
+          <li data-i18n="p4_a3">Pet food.</li>
+          <li data-i18n="p4_a4">Alimentação de répteis e animais exóticos.</li>
+          <li data-i18n="p4_a5">Formulações para nutrição animal.</li>
+          <li data-i18n="p4_a6">Pesquisa e desenvolvimento de novos produtos.</li>
+        </ul>
+      </div>
+      <div class="product__benefits">
+        <h3 class="product__subtitle" data-i18n="sub_main_benefits">Principais benefícios</h3>
+        <ul class="product__list">
+          <li data-i18n="p4_b1">Alto teor de proteína e energia.</li>
+          <li data-i18n="p4_b2">Longa vida útil.</li>
+          <li data-i18n="p4_b3">Fácil armazenamento e transporte.</li>
+          <li data-i18n="p4_b4">Produto natural e sustentável.</li>
+          <li data-i18n="p4_b5">Excelente aceitação pelos animais.</li>
+          <li data-i18n="p4_b6">Redução de perdas associadas ao armazenamento de produtos frescos.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div data-contato-produto="p4_name"></div>
+  </div>
+</section>
+
+<section class="product" id="produto-frass">
+  <div class="container">
+    <p class="kicker" data-i18n="p5_kicker">Fertilizante</p>
+    <h2 class="product__name" data-i18n="p5_name">Frass</h2>
+    <div class="product__grid">
+      <div class="product__about">
+        <h3 class="product__subtitle" data-i18n="sub_about">Sobre o produto</h3>
+        <p data-i18n="p5_about">O frass é um fertilizante orgânico natural proveniente do processo de criação das larvas. Rico em matéria orgânica e nutrientes, auxilia na melhoria da fertilidade do solo, no desenvolvimento das plantas e na promoção da atividade microbiológica.</p>
+      </div>
+      <div class="product__benefits">
+        <h3 class="product__subtitle" data-i18n="sub_main_benefits">Principais benefícios</h3>
+        <ul class="product__list">
+          <li data-i18n="p5_b1">Melhora a estrutura do solo.</li>
+          <li data-i18n="p5_b2">Favorece a retenção de água.</li>
+          <li data-i18n="p5_b3">Fonte natural de nutrientes.</li>
+          <li data-i18n="p5_b4">Contribui para a agricultura sustentável.</li>
+          <li data-i18n="p5_b5">Pode ser utilizado em diversas culturas agrícolas.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div data-contato-produto="p5_name"></div>
+  </div>
+</section>
+
+<section class="cta-banner">
+  <div class="container cta-banner__inner">
+
+    <div class="cta-banner__text">
+      <p class="kicker kicker--light" data-i18n="cta_kicker">Biopark · Toledo (PR)</p>
+      <h2 class="cta-banner__title" data-i18n="cta_title">Onde a ciência encontra a sustentabilidade</h2>
+
+      <p class="cta-banner__lead" data-i18n="cta_lead">Instalada no ecossistema de inovação do Biopark, em Toledo (PR), a PROTEINS opera na interseção entre ciência, tecnologia e sustentabilidade. A empresa desenvolve soluções que exploram o potencial das proteínas de origem entomológica para gerar ingredientes de alto valor nutricional, com foco em eficiência produtiva, qualidade e responsabilidade ambiental. A presença dentro do Biopark conecta a operação a uma rede de pesquisa, infraestrutura tecnológica e parcerias acadêmicas que ampliam sua capacidade de inovação.</p>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contato">
+  <div class="container">
+    <p class="kicker kicker--light" data-i18n="contact_kicker">Contato</p>
+    <h2 class="contact__title" data-i18n="contact_title">Fale com a gente</h2>
+    <p class="contact__lead" data-i18n="contact_lead">Quer conhecer nossos produtos ou conversar sobre uma parceria? Escolha o canal que preferir.</p>
+
+    <div class="contact__grid">
+
+      <a class="contact__card" href="https://www.instagram.com/proteins_oficial" target="_blank" rel="noopener">
+        <span class="contact__icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24"><path d="M9 4L7.8 5.6c-.2.3-.5.4-.8.4H4.5A2.5 2.5 0 0 0 2 8.5v9A2.5 2.5 0 0 0 4.5 20h15a2.5 2.5 0 0 0 2.5-2.5v-9A2.5 2.5 0 0 0 19.5 6H17c-.3 0-.6-.1-.8-.4L15 4H9zm3 4.5a4.5 4.5 0 1 1 0 9 4.5 4.5 0 0 1 0-9zm0 2a2.5 2.5 0 1 0 0 5 2.5 2.5 0 0 0 0-5z"/></svg>
+        </span>
+        <span class="contact__label">Instagram</span>
+        <span class="contact__value">@proteins_oficial</span>
+      </a>
+
+      <a class="contact__card" href="https://wa.me/554599116499" target="_blank" rel="noopener">
+        <span class="contact__icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24"><path d="M12 3C6.9 3 2.8 6.6 2.8 11c0 1.9.8 3.7 2.1 5.1-.2 1-.6 2.4-1 3.4-.1.4.3.7.6.5 1.4-.7 2.7-1.4 3.3-1.8 1.3.4 2.7.6 4.2.6 5.1 0 9.2-3.6 9.2-8s-4.1-8-9.2-8z"/></svg>
+        </span>
+        <span class="contact__label">WhatsApp</span>
+        <span class="contact__value">(45) 9911-6499</span>
+      </a>
+
+      <a class="contact__card" href="mailto:contato@proteins.com.br">
+        <span class="contact__icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24"><path d="M4 5h16a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2zm0 2.2v.2l8 4.7 8-4.7v-.2l-8 4.6-8-4.6zM4 9.7V17h16V9.7l-8 4.6-8-4.6z"/></svg>
+        </span>
+        <span class="contact__label" data-i18n="contact_email_label">E-mail</span>
+        <span class="contact__value">contato@proteins.com.br</span>
+      </a>
+    </div>
+
+    <p class="contact__copy" data-i18n="contact_copy">© 2026 Proteins · Biopark, Toledo (PR)</p>
+  </div>
+</section>
+
+<script src="js/i18n.js"></script>
+
+<script>
+(function () {
+  var hero = document.querySelector('.hero');
+  if (!hero) return;
+
+  var heroTop = 0, runway = 0;
+  function measure() {
+    heroTop = hero.getBoundingClientRect().top + window.scrollY;
+    runway  = hero.offsetHeight - window.innerHeight;
+  }
+
+  function update() {
+
+    var praw   = runway > 0 ? (window.scrollY - heroTop) / runway : 0;
+    var shrink = praw < 0 ? 0 : (praw > 1 ? 1 : praw);
+
+    hero.style.setProperty('--shrink', shrink.toFixed(4));
+  }
+
+  var ticking = false;
+  function onScroll() {
+    if (ticking) return;
+    ticking = true;
+    requestAnimationFrame(function () { update(); ticking = false; });
+  }
+  function onResize() { measure(); update(); }
+
+  window.addEventListener('scroll', onScroll, { passive: true });
+  window.addEventListener('resize', onResize);
+  window.addEventListener('load', onResize);
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(onResize);
+
+  measure();
+  update();
+})();
+
+(function () {
+  var v = document.querySelector('.hero__video');
+  if (!v) return;
+  v.muted = true;
+  v.setAttribute('muted', '');
+  v.setAttribute('playsinline', '');
+
+  function tryPlay() {
+    var p = v.play();
+    if (p && p.catch) { p.catch(function () {}); }
+  }
+  tryPlay();
+
+  ['click', 'touchstart', 'scroll', 'keydown'].forEach(function (ev) {
+    window.addEventListener(ev, tryPlay, { once: true, passive: true });
+  });
+
+  document.addEventListener('visibilitychange', function () {
+    if (!document.hidden) tryPlay();
+  });
+})();
+
+(function () {
+
+  if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+
+  var STEP = 0.015;
+
+  document.documentElement.classList.add('rv-on');
+
+  function wrapInto(node, ctx) {
+    Array.prototype.slice.call(node.childNodes).forEach(function (child) {
+      if (child.nodeType === 3) {
+        var frag = document.createDocumentFragment();
+        child.textContent.split(/(\s+)/).forEach(function (tok) {
+          if (tok === '') return;
+          if (/^\s+$/.test(tok)) { frag.appendChild(document.createTextNode(tok)); return; }
+          var s = document.createElement('span');
+          s.className = 'rv-w';
+          s.textContent = tok;
+          s.style.transitionDelay = (ctx.w * STEP).toFixed(3) + 's';
+          frag.appendChild(s);
+          ctx.w++;
+        });
+        node.replaceChild(frag, child);
+      } else if (child.nodeType === 1 && child.className !== 'rv-w') {
+        wrapInto(child, ctx);
+      }
+    });
+  }
+
+  function prepare(root, sel) {
+    if (!root) return null;
+    var blocks = root.querySelectorAll(sel);
+    if (!blocks.length) return null;
+    var ctx = { w: 0 };
+    blocks.forEach(function (block) {
+
+      if (block.tagName === 'LI') block.style.setProperty('--rvd', (ctx.w * STEP).toFixed(3) + 's');
+      wrapInto(block, ctx);
+    });
+    return root;
+  }
+
+  var mods = [
+    prepare(document.querySelector('.mission'),        '.mission__statement, .mission__p, .mission__list li'),
+    prepare(document.querySelector('.cta-banner'),     '.cta-banner__lead')
+  ];
+  mods = mods.filter(Boolean);
+
+  if (!('IntersectionObserver' in window)) {
+    mods.forEach(function (m) { m.classList.add('is-revealed'); });
+    return;
+  }
+
+  var io = new IntersectionObserver(function (entries) {
+    entries.forEach(function (e) {
+      if (e.isIntersecting) {
+        e.target.classList.add('is-revealed');
+        io.unobserve(e.target);
+      }
+    });
+  }, { root: null, rootMargin: '0px 0px -25% 0px', threshold: 0 });
+
+  mods.forEach(function (m) { io.observe(m); });
+})();
+</script>
+
+<script src="js/nav.js" defer></script>
+
+<script src="js/contato.js" defer></script>
+
+</body>
+</html>
